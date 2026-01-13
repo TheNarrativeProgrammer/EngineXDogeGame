@@ -1,0 +1,28 @@
+﻿  BoxColliderComponent.cpp
+  CircleColliderComponent.cpp
+  BoxRenderComponent.cpp
+  CircleRenderComponent.cpp
+  Component.cpp
+  Actor.cpp
+  Game.cpp
+  Main.cpp
+  TransformComponent.cpp
+  RenderComponent.cpp
+  RenderEngine.cpp
+  PhysicsComponent.cpp
+  PhysicsEngine.cpp
+  Ship.cpp
+  StateMachine.cpp
+  State.cpp
+  InputState.cpp
+  InputManager.cpp
+  MovementComponent.cpp
+  Rock.cpp
+  Generating Code...
+  Compiling...
+  RockSpawner.cpp
+  Generating Code...
+EngineXd.lib(Engine.obj) : warning LNK4099: PDB 'EngineX.pdb' was not found with 'EngineXd.lib(Engine.obj)' or at 'D:\pg27reid\Term3\source\repos\c++Term3\PG27ReidGillis_RockDodgeGame\EngineXForStudent_Final\Build\EngineX.pdb'; linking object as if no debug info
+EngineXd.lib(RenderPacket.obj) : warning LNK4099: PDB 'EngineX.pdb' was not found with 'EngineXd.lib(RenderPacket.obj)' or at 'D:\pg27reid\Term3\source\repos\c++Term3\PG27ReidGillis_RockDodgeGame\EngineXForStudent_Final\Build\EngineX.pdb'; linking object as if no debug info
+EngineXd.lib(System.obj) : warning LNK4099: PDB 'EngineX.pdb' was not found with 'EngineXd.lib(System.obj)' or at 'D:\pg27reid\Term3\source\repos\c++Term3\PG27ReidGillis_RockDodgeGame\EngineXForStudent_Final\Build\EngineX.pdb'; linking object as if no debug info
+  GameEngineX.vcxproj -> D:\pg27reid\Term3\source\repos\c++Term3\PG27ReidGillis_RockDodgeGame\EngineXForStudent_Final\Build\GameEngineXd.exe
